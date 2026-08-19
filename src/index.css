@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff5f8;
+  color: #5b4650;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(180, 120, 145, 0.15);
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+  color: #d66f91;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #9b7b87;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 13px 15px;
+  border: 2px solid #f3cbd8;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #df8eaa;
+}
+
+.input-area button {
+  border: none;
+  background: #df8eaa;
+  color: white;
+  padding: 0 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.input-area button:hover {
+  background: #d47798;
+}
+
+.task-list {
+  margin-top: 22px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #fff1f5;
+  border-radius: 12px;
+}
+
+.task span {
+  cursor: pointer;
+  flex: 1;
+}
+
+.task button {
+  border: none;
+  background: transparent;
+  color: #d66f91;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.counter {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #a3838f;
+}
+
+.task {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(214, 111, 145, 0.12);
+}
+
+.input-area button,
+.task button {
+  transition: transform 0.15s ease;
+}
+
+.input-area button:hover,
+.task button:hover {
+  transform: scale(1.08);
+}
+
+.task span {
+  transition: color 0.2s ease;
+}
+
+.task span:hover {
+  color: #d66f91;
+}
+
+input {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 0 3px rgba(223, 142, 170, 0.15);
+}
+
+.clear-button {
+  display: block;
+  margin: 12px auto 0;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fff1f5;
+  color: #d66f91;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.clear-button:hover {
+  background: #f9dce6;
+  transform: scale(1.05);
+}
